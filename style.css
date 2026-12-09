@@ -120,37 +120,18 @@ a {
 }
 
 @media (max-width: 640px) {
-    header > div {
-        gap: 8px;
-    }
-    header a:first-child {
-        display: flex;
-        align-items: center;
-        gap: 2px !important;
-        flex: 1 1 auto;
-        min-width: 0;
-        overflow: hidden;
-    }
-    header a:first-child > *:not(.brand-logo) {
-        flex-shrink: 0;
-        white-space: nowrap;
-    }
     .brand-logo {
-        flex: 1 1 0%;
-        width: 0;
-        min-width: 0;
-        max-width: 110px;
-        height: 36px;
-        object-fit: contain;
-        object-position: left center;
-        margin-left: 0;
-    }
-    header nav,
-    header a:last-child {
-        flex-shrink: 0;
-        white-space: nowrap;
+        height: 58px;
+        max-width: 185px;
     }
 }
+
+@media (max-width: 486px) {
+    .brand-logo {
+        display: none !important;
+    }
+}
+
 
 
 
