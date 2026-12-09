@@ -112,11 +112,20 @@ a {
 }
 
 .brand-logo {
-    width: 160px;
-    height: 58px;
+    width: auto;
+    height: 76px;
+    max-width: 240px;
     object-fit: contain;
     mix-blend-mode: screen;
 }
+
+@media (max-width: 640px) {
+    .brand-logo {
+        height: 58px;
+        max-width: 185px;
+    }
+}
+
 
 .brand-fallback {
     display: none;
