@@ -120,9 +120,18 @@ a {
 }
 
 @media (max-width: 640px) {
+    header a:first-child {
+        display: inline-flex;
+        align-items: center;
+        gap: 0px !important;
+        max-width: 66%;
+    }
     .brand-logo {
-        height: 58px;
-        max-width: 185px;
+        height: 36px;
+        width: auto;
+        max-width: 95px;
+        margin-left: -4px;
+        flex-shrink: 1;
     }
 }
 
